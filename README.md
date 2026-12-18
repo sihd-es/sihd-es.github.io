@@ -23,5 +23,6 @@ Las páginas legales están en `/legal/`:
 - `/legal/terms.html`
 - `/legal/cookies.html`
 - `/legal/ai-policy.html`
+- `/legal/data-deletion.html`
 
 El footer de `index.html` apunta a estas URLs.
